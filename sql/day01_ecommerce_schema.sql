@@ -55,3 +55,6 @@ WHERE status = 'COMPLETED'
 GROUP BY product_category
 HAVING SUM(amount) > 5000
 ORDER BY total_revenue DESC;
+
+
+
